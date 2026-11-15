@@ -33,3 +33,6 @@
 # LineageOS health / livedisplay (from LineageOS device_lineage_sepolicy lineage-24.0)
 /(vendor|system/vendor)/bin/hw/vendor\.lineage\.health-service\.default u:object_r:hal_lineage_health_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor\.lineage\.livedisplay-service.sysfs u:object_r:hal_lineage_livedisplay_sysfs_exec:s0
+# LineageOS IR HAL (from LineageOS device_lineage_sepolicy lineage-24.0)
+/dev/lirc0                                                            u:object_r:lirc_device:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.ir-service\.lineage u:object_r:hal_ir_default_exec:s0

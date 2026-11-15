@@ -3,3 +3,5 @@ vendor_internal_prop(vendor_camera_remapid_prop)
 
 # Camera skip failed IDs
 vendor_internal_prop(vendor_camera_skip_failed_ids_prop)
+# LineageOS IR HAL (from LineageOS device_lineage_sepolicy lineage-24.0)
+vendor_internal_prop(vendor_ir_prop)
