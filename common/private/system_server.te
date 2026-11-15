@@ -14,3 +14,6 @@ get_prop(system_server, vendor_persist_camera_prop)
 
 # Freeform
 add_service(system_server, lmo_freeform_service);
+# LineageOS health / livedisplay (from LineageOS device_lineage_sepolicy lineage-24.0)
+hal_client_domain(system_server, hal_lineage_health)
+hal_client_domain(system_server, hal_lineage_livedisplay)

@@ -10,3 +10,5 @@ allow platform_app sysfs_thermal:file r_file_perms;
 
 # Allow SystemUI to set touch sensitivity prop
 allow platform_app debug_prop:property_service set;
+# LineageOS health / livedisplay (from LineageOS device_lineage_sepolicy lineage-24.0)
+hal_client_domain(platform_app, hal_lineage_livedisplay)

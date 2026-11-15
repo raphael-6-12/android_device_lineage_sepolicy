@@ -1,2 +1,4 @@
 type proc_deny_new_usb, fs_type, proc_type;
 type sysfs_usb_data_enabled, fs_type, sysfs_type;
+# LineageOS health / livedisplay (from LineageOS device_lineage_sepolicy lineage-24.0)
+type sysfs_livedisplay_tuneable, fs_type, sysfs_type;
